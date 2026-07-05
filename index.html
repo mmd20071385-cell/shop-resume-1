@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> فروشگاه خفن و مدرن</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_qQgsKJvfaRX9Ubca3Im5q5_dMQtz_C-AXA&s" type="image/x-icon">
+</head>
+<body class="bg-slate-950 text-white overflow-x-hidden">
+  <div id="cursor-follower"></div>
+
+  <!-- Navbar -->
+ <!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-xl border-b border-sky-400/20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-7 h-7 rounded-full bg-gradient-to-br from-sky-400 to-cyan-500"></div>
+        <span class="text-xl font-black">نمونه سایت فروشگاهی</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
+        <a href="index.html" class="hover:text-sky-400 transition">خانه</a>
+        <a href="shop.html" class="hover:text-sky-400 transition">فروشگاه</a>
+        <a href="about.html" class="hover:text-sky-400 transition">درباره ما</a>
+        <a href="contact.html" class="hover:text-sky-400 transition">تماس با ما</a>
+        <a href="cart.html" class="relative hover:text-sky-400 transition">سبد خرید</a>
+      </nav>
+
+      <!-- Mobile Toggle Button -->
+      <button id="menu-btn" class="md:hidden p-2 text-sky-400">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by default) -->
+  <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-sky-400/20 p-6 space-y-4">
+    <a href="index.html" class="block py-2 text-white hover:text-sky-400">خانه</a>
+    <a href="shop.html" class="block py-2 text-white hover:text-sky-400">فروشگاه</a>
+    <a href="about.html" class="block py-2 text-white hover:text-sky-400 pb-6">درباره ما</a>
+    <a href="contact.html" class="hover:text-sky-400 transition">تماس با ما</a>
+    <a href="cart.html" class="block py-2 text-white hover:text-sky-400">سبد خرید</a>
+  </div>
+</header>
+
+
+  <!-- Hero -->
+  <section class="pt-32 pb-20 hero-grid relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(56,189,248,0.25),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(14,165,233,0.20),transparent_28%)]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-sky-400/20 text-sky-300 text-sm mb-6">
+            ✨ فروشگاه مدرن، روشن و خفن
+          </span>
+          <h1 class="text-2xl sm:text-5xl lg:text-3xl font-black leading-tight">
+            تجربه 
+            <span class="text-transparent bg-clip-text bg-gradient-to-l from-sky-300 to-cyan-500">فوق‌العاده</span>
+            برای طراحی وب
+          </h1>
+          <p class="mt-6 text-justify text-slate-300 text-lg leading-8 max-w-xl">
+            یک فروشگاه فارسی کامل با طراحی شیک، محصولات متنوع، سبد خرید پویا و صفحات حرفه‌ای.
+            مناسب برای فروشگاه های بزرگ , کاملاً مدرن و چشم‌گیر.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="shop.html" class="px-6 py-4 rounded-2xl bg-sky-400 text-slate-950 font-bold hover:scale-105 transition">
+              مشاهده فروشگاه
+            </a>
+            <a href="about.html" class="px-6 py-4 rounded-2xl border border-white/10 bg-white/5 hover:bg-white/10 transition">
+              درباره ما
+            </a>
+          </div>
+
+          <div class="mt-10 grid grid-cols-3 gap-4 max-w-lg">
+            <div class="glass-card">
+              <div class="text-2xl font-black text-sky-300">10+</div>
+              <div class="text-sm text-slate-300">محصول منتخب</div>
+            </div>
+            <div class="glass-card">
+              <div class="text-2xl font-black text-sky-300">24/7</div>
+              <div class="text-sm text-slate-300">پشتیبانی</div>
+            </div>
+            <div class="glass-card">
+              <div class="text-2xl font-black text-sky-300">100%</div>
+              <div class="text-sm text-slate-300">ریسپانسیو</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="floating-card big-shape"></div>
+          <div class="floating-card small-shape"></div>
+
+          <div class="relative z-10 rounded-[2rem] p-6 bg-white/5 border border-white/10 shadow-2xl shadow-sky-500/10 backdrop-blur-xl">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="rounded-3xl p-4 bg-gradient-to-br from-sky-400 to-cyan-500 text-slate-950">
+                <div class="text-sm font-bold">تخفیف ویژه</div>
+                <div class="text-3xl font-black mt-2">30%</div>
+              </div>
+              <div class="rounded-3xl p-4 bg-slate-900 border border-white/10">
+                <div class="text-sm text-slate-400">پرفروش امروز</div>
+                <div class="text-lg font-bold mt-2">هدفون بلوتوث</div>
+              </div>
+              <div class="rounded-3xl p-4 bg-slate-900 border border-white/10 col-span-2">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <div class="text-slate-400 text-sm">کیفیت ساخت</div>
+                    <div class="font-bold text-xl mt-1">طراحی لوکس + UI حرفه‌ای</div>
+                  </div>
+                  <div class="w-16 h-16 rounded-xl bg-sky-400/20 border border-sky-400/30 ">
+                    <img src="./assets/a.png">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="feature-card text-center">
+          <h3 class="text-xl font-bold">طراحی مدرن</h3>
+          <p class="text-slate-300 mt-3">رنگ‌بندی حرفه‌ای، باکس‌های شیشه‌ای، گرادیان و حس سه‌بعدی نرم.</p>
+        </div>
+        <div class="feature-card text-center">
+          <h3 class="text-xl font-bold">کاملاً پویا</h3>
+          <p class="text-slate-300 mt-3">افزودن به سبد خرید، محاسبه قیمت، نمایش تعداد و جزئیات محصول.</p>
+        </div>
+        <div class="feature-card text-center">
+          <h3 class="text-xl font-bold">ریسپانسیو واقعی</h3>
+          <p class="text-slate-300 mt-3">روی موبایل، تبلت و دسکتاپ عالی نمایش داده می‌شود.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-3xl font-black">محصولات منتخب</h2>
+          <p class="text-slate-400 mt-2">چند محصول جذاب برای نمایش حرفه‌ای فروشگاه</p>
+        </div>
+        <a href="shop.html" class="text-sky-300 hover:text-sky-200 transition">مشاهده همه</a>
+      </div>
+      <div id="featured-products" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-20 border-t border-white/10 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 text-slate-400 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© 2026 نمونه سایت فروشگاهی - همه حقوق محفوظ است </p>
+      <div class="flex gap-5">
+        <a href="about.html" class="hover:text-sky-300">درباره ما</a>
+        <a href="contact.html" class="hover:text-sky-300">تماس با ما</a>
+        <a href="shop.html" class="hover:text-sky-300">فروشگاه</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
